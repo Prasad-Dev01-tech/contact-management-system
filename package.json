@@ -1,0 +1,13 @@
+{
+  "name": "contact-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A beginner-friendly REST API and small web UI for managing contacts.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}

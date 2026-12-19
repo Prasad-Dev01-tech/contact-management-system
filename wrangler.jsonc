@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "contact-manager-portfolio",
+  "main": "./worker.mjs",
+  "compatibility_date": "2026-12-04",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "CONTACTS",
+      "id": "b0b58991259243c4ba1f4944e67e64f8"
+    }
+  ]
+}

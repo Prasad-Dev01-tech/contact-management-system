@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>Contact Manager</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="/"><span class="brand-mark">C</span><span>contact<span class="brand-light">book</span></span></a><span class="local-badge"><i></i> Portfolio demo · use sample data only</span></header>
+    <section class="intro"><div><p class="eyebrow">PERSONAL CONTACTS</p><h1>People, <span>well connected.</span></h1><p class="subheading">Keep the important details close, all in one place.</p></div><button class="button primary" id="add-contact"><span>＋</span> Add contact</button></section>
+    <section class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search name, email, phone or company…" autocomplete="off"><kbd>/</kbd></label><label class="filter-wrap"><span class="sr-only">Filter by company</span><select id="company-filter"><option value="">All companies</option></select></label></section>
+    <div class="results-line"><span id="result-count">Loading contacts…</span><span id="status" role="status"></span></div>
+    <section id="contact-list" class="contact-list" aria-live="polite"></section>
+    <footer><span>CONTACTBOOK <b>·</b> BUILT TO KEEP YOU CLOSE</span><span>Simple by design <b>✳</b></span></footer>
+  </main>
+  <dialog id="contact-dialog">
+    <form id="contact-form" method="dialog">
+      <div class="dialog-head"><div><p class="eyebrow">CONTACT DETAILS</p><h2 id="dialog-title">Add a contact</h2></div><button type="button" class="close-button" id="close-dialog" aria-label="Close">×</button></div>
+      <input type="hidden" id="contact-id">
+      <label class="field">Full name <span>*</span><input id="name" name="name" required minlength="2" maxlength="80" placeholder="e.g. Jordan Lee"></label>
+      <div class="field-row"><label class="field">Email<input id="email" name="email" type="email" maxlength="254" placeholder="jordan@example.com"></label><label class="field">Phone<input id="phone" name="phone" maxlength="30" placeholder="+1 555 010 2040"></label></div>
+      <label class="field">Company<input id="company" name="company" maxlength="100" placeholder="Company or organization"></label>
+      <label class="field">Notes<textarea id="notes" name="notes" maxlength="1000" rows="3" placeholder="A detail you'd like to remember…"></textarea></label>
+      <p id="form-error" class="form-error" role="alert"></p>
+      <div class="dialog-actions"><button type="button" class="button quiet" id="cancel-dialog">Cancel</button><button class="button primary" type="submit" id="save-button">Save contact <span>→</span></button></div>
+    </form>
+  </dialog>
+</body>
+</html>
